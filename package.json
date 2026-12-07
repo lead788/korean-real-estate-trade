@@ -1,0 +1,53 @@
+{
+  "name": "korean-real-estate-trade",
+  "version": "1.0.0",
+  "description": "부동산 매매 실거래가와 전월세 시장을 분석하는 Node.js 라이브러리 | Korean real-estate transaction prices and rent market analysis.",
+  "keywords": [
+    "korean",
+    "korea",
+    "real-estate-price",
+    "apartment-price",
+    "rent-market",
+    "실거래가",
+    "부동산실거래가",
+    "전월세",
+    "아파트시세",
+    "매매시세",
+    "부동산시세",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/rtms_trade?utm_source=npm&utm_medium=lib&utm_campaign=korean-real-estate-trade",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-real-estate-trade.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-real-estate-trade/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
