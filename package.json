@@ -1,6 +1,6 @@
 {
   "name": "korean-real-estate-trade",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "부동산 매매 실거래가와 전월세 시장을 분석하는 Node.js 라이브러리 | Korean real-estate transaction prices and rent market analysis.",
   "keywords": [
     "korean",
